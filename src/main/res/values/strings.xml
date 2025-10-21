@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flow Lifecycle Demo</string>
+    <string name="crash_scenario">Crash Scenario (Improper Flow Collection)</string>
+    <string name="proper_scenario">Proper Flow Collection</string>
+    <string name="start_flow">Start Flow</string>
+    <string name="stop_flow">Stop Flow</string>
+    <string name="counter_value">Counter: %d</string>
+    <string name="status_running">Status: Running</string>
+    <string name="status_stopped">Status: Stopped</string>
+    <string name="warning_text">Warning: This will cause a crash due to improper Flow collection!</string>
+    <string name="safe_text">This properly collects the Flow in lifecycle</string>
+</resources>
